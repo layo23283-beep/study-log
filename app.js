@@ -1,5 +1,5 @@
 import {createClient} from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
-const SUPABASE_URL="https://infzygbftcuvxcxgvwxb.supabase.co"; // Supabase Project URL
+const SUPABASE_URL="https://infzygbftcuvxcxgvwxb.supabase.co";
 const SUPABASE_ANON_KEY="sb_publishable_GMUs9FKFP-o12LsrZDqZ6Q_VRb-O26j"; // anon/public key only; never use service_role
 const subjects=["憲法","行政法","民法","商法","民事訴訟法","刑法","刑事訴訟法","その他"],$=x=>document.getElementById(x),today=()=>new Date().toLocaleDateString("sv-SE"),addDays=(d,n)=>{let x=new Date(d+"T12:00:00");x.setDate(x.getDate()+n);return x.toLocaleDateString("sv-SE")},esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let books=[],lessons=[],client=null,user=null;
